@@ -1,0 +1,14 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "subPackages": [],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#ffff7f",
+    "backgroundColor": "#ffffff"
+  },
+  "lazyCodeLoading": "requiredComponents",
+  "usingComponents": {}
+}
